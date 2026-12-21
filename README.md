@@ -48,6 +48,7 @@ A carefully selected collection of **AI tools, open-source projects, and tech re
 | Ollama | Run LLMs locally with simple setup |
 | LM Studio | Local LLM UI for experimentation |
 | LangChain | Framework for building AI apps |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | MIT-licensed, self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing |
 
 ---
 
